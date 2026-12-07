@@ -1,0 +1,21 @@
+{
+  "name": "محرك الملزمة — استوديو التصميم التعليمي Pro",
+  "short_name": "محرك الملزمة",
+  "description": "محرر احترافي لتصميم الملازم التعليمية بمقاس A4 مع هويات الأساتذة، المحول الذكي، الفهرس التلقائي، هوامش التجليد، والبحث الشامل",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#E9E6F0",
+  "theme_color": "#4A3B69",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
